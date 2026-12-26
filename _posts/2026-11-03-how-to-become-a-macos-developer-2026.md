@@ -23,7 +23,7 @@ excerpt: "macOS development is Apple-platform development with a desktop accent.
 
 If you've read the [Desktop App Developer post](https://dynamicbytes.blog/how-to-become-a-desktop-app-developer-2026/) and the quiz pointed you here - or you already knew the Mac was your lane before you got anywhere near a quiz - this is the full, deep breakdown. Everything shared across desktop platforms was already covered there, and the [Windows post](https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/) covers the other big desktop platform in the same depth. This post is entirely about what's specific to building for the Mac.
 
-One thing worth clearing up first: this post is about **native** macOS development - Swift and Apple's own frameworks. If what you actually had in mind is one codebase that runs on Windows, macOS, and Linux using web technologies like Electron or Tauri, that's cross-platform desktop development, and it gets its own dedicated [post](https://dynamicbytes.blog/coming-soon/) on this blog.
+One thing worth clearing up first: this post is about **native** macOS development - Swift and Apple's own frameworks. If what you actually had in mind is one codebase that runs on Windows, macOS, and Linux using web technologies like Electron or Tauri, that's cross-platform desktop development, and it gets its own dedicated [post](https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/) on this blog.
 
 This post is also fully standalone. If you've read the [iOS post](https://dynamicbytes.blog/how-to-become-an-ios-developer-2026/), some of the Swift and Xcode basics below will look familiar, and that's deliberate - you shouldn't need to read two posts to get one complete picture.
 
@@ -110,10 +110,10 @@ The tree below is the short version of everything above, shaped as a few questio
           <span class="dtree-node dtree-node-plain">New app: does it need to run on Windows or Linux too?</span>
           <ul>
             <li>
-              <a href="/coming-soon/" class="dtree-node dtree-node-leaf">
+              <a href="https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/" class="dtree-node dtree-node-leaf">
                 Yes
                 <span class="dtree-sub">Cross-Platform Desktop</span>
-                <span class="dtree-badge">Coming Soon</span>
+                <span class="dtree-badge-live">Read Now</span>
               </a>
             </li>
             <li>
@@ -951,6 +951,6 @@ Unlike cybersecurity, where certifications like Security+ or OSCP carry real wei
 
 **You've got the full picture:** what macOS development actually involves, the honest SwiftUI, AppKit, and Mac Catalyst breakdown, which Mac you need now that Xcode 27 is Apple-silicon-only, the platform features that make a Mac app feel native, the Mac App Store versus notarized downloads, what Xcode's AI agents really do for you, salaries and demand, and a complete roadmap from Swift fundamentals through shipping your first app.
 
-If cross-platform desktop development - Electron, Tauri - is calling instead, or you want to see how the other desktop platforms compare, the [Desktop App Developer post](https://dynamicbytes.blog/how-to-become-a-desktop-app-developer-2026/) is the hub, the [Windows post](https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/) is live, the [Linux post](https://dynamicbytes.blog/how-to-become-a-linux-desktop-developer-2027/) is live as well, and the [Cross-Platform Desktop post](https://dynamicbytes.blog/coming-soon/) is on the way. And if the Apple ecosystem as a whole is where you're headed, the [iOS post](https://dynamicbytes.blog/how-to-become-an-ios-developer-2026/) is the natural next step.
+If cross-platform desktop development - Electron, Tauri - is calling instead, or you want to see how the other desktop platforms compare, the [Desktop App Developer post](https://dynamicbytes.blog/how-to-become-a-desktop-app-developer-2026/) is the hub, the [Windows post](https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/) is live, the [Linux post](https://dynamicbytes.blog/how-to-become-a-linux-desktop-developer-2027/) is live as well, and the [Cross-Platform Desktop post](https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/) is also live. And if the Apple ecosystem as a whole is where you're headed, the [iOS post](https://dynamicbytes.blog/how-to-become-an-ios-developer-2026/) is the natural next step.
 
 *For questions, portfolio feedback, or to argue about SwiftUI vs AppKit - the community links are in the footer.*
