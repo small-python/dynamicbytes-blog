@@ -67,7 +67,7 @@ Every part of that picture has a name:
 > 
 > An installable web app (PWA) can run in its own window, work offline, and update itself, with no installer and no signing. If your idea doesn't need deep file access, background services, or system integration, try that first. Electron and Tauri earn their weight when you need what a browser won't give you. Ask what the browser can't do for your idea before you reach for either.
 
-**The verdict:** Cross-platform Desktop Development is a strong choice if you already know the web, want to reach every desktop from one codebase, and care more about shipping quickly than about squeezing out every ounce of native polish. It's a weaker choice if the very best native feel is the point of your product, and that's what the native posts are for.
+**The verdict:** Cross-platform desktop development is a strong choice if you already know the web, want to reach every desktop from one codebase, and care more about shipping quickly than about squeezing out every ounce of native polish. It's a weaker choice if the very best native feel is the point of your product, and that's what the native posts are for.
 
 ---
 
@@ -110,8 +110,8 @@ Electron now defaults to safe settings, and most beginner mistakes come from tur
 - **Context isolation:** This keeps your page's JavaScript in a separate world from Electron's powerful APIs. It's been the default since Electron 12.
 - **The process sandbox:** This limits what the renderer process can do. It's been the default since Electron 20, and Electron's docs note that turning off context isolation also turns off the sandbox.
 - **Never enable `nodeIntegration` for pages that show remote content:** Electron's docs warn that disabling Node.js integration helps stop an XSS bug from escalating into remote code execution.
-- **Use a preload script and `contextBridge:`** This is to give your page a few specific, named functions, instead of handing it the whole of Node.js. The first-screen example below does exactly this.
-- **Only load content you trust:** This sets a Content-Security-Policy, and keep Electron updated, because you ship Chromium and Node.js with your app.
+- **Use a preload script and `contextBridge`:** This gives your page a few specific, named functions, instead of handing it the whole of Node.js. The first-screen example below does exactly this.
+- **Only load content you trust, and limit what it can do:** Set a Content-Security-Policy and keep Electron updated, because you ship Chromium and Node.js with your app.
 
 ### Tauri: Deny by Default
 
@@ -124,7 +124,7 @@ Tauri has a different trade-off to keep in mind: because it uses the system's we
 - **Treat everything the page sends to your native code as untrusted:** Validate it, as you would a request arriving at a server.
 - **Give your native layer the smallest set of powers it needs:** A function that returns the platform name is safe. A function that runs any command it's handed is not.
 - **Keep your npm dependencies and your toolchain updated:** A desktop app is only as safe as the weakest package inside it.
-- Don't load remote content in a window that has native powers.
+- **Keep remote content away from native powers:** Don't load remote content in a window that has native powers.
 
 **The honest takeaway:** Neither framework can make careless code safe. The point of the settings above is that a mistake in your interface shouldn't automatically become a mistake on your user's machine.
 
@@ -143,22 +143,12 @@ The tree below is the short version of everything above, shaped as a few questio
           <span class="dtree-node dtree-node-plain">No, just one platform</span>
           <ul>
             <li>
-              <a href="https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/" class="dtree-node dtree-node-leaf">
-                Windows only
-                <span class="dtree-sub">Windows Developer</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://dynamicbytes.blog/how-to-become-a-macos-developer-2026/" class="dtree-node dtree-node-leaf">
-                macOS only
-                <span class="dtree-sub">macOS Developer</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://dynamicbytes.blog/how-to-become-a-linux-desktop-developer-2027/" class="dtree-node dtree-node-leaf">
-                Linux only
-                <span class="dtree-sub">Linux Desktop Developer</span>
-              </a>
+              <span class="dtree-node dtree-node-leaf dtree-node-links">
+                Pick your platform
+                <a href="https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/" class="dtree-link">Windows</a>
+                <a href="https://dynamicbytes.blog/how-to-become-a-macos-developer-2026/" class="dtree-link">macOS</a>
+                <a href="https://dynamicbytes.blog/how-to-become-a-linux-desktop-developer-2027/" class="dtree-link">Linux</a>
+              </span>
             </li>
           </ul>
         </li>
@@ -167,19 +157,19 @@ The tree below is the short version of everything above, shaped as a few questio
           <ul>
             <li>
               <a href="#electron" class="dtree-node dtree-node-leaf">
-                Identical rendering everywhere, a pure JavaScript stack, the biggest ecosystem
+                Identical everywhere, pure JavaScript
                 <span class="dtree-sub">Electron</span>
               </a>
             </li>
             <li>
               <a href="#tauri" class="dtree-node dtree-node-leaf">
-                Small installers, low memory, and willing to learn some Rust
+                Small installers, some Rust
                 <span class="dtree-sub">Tauri</span>
               </a>
             </li>
             <li>
               <a href="#other-options" class="dtree-node dtree-node-leaf">
-                Not a web interface at all
+                Not a web interface
                 <span class="dtree-sub">Other options</span>
               </a>
             </li>
@@ -349,6 +339,43 @@ a.dtree-node:hover {
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--accent);
+}
+
+/* Cross-platform desktop post: stop leaf boxes squeezing and breaking words mid-word */
+.dtree {
+  width: max-content;
+  margin: 0 auto;
+}
+
+.dtree li {
+  flex: 0 0 auto;
+}
+
+.dtree-node {
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+  max-width: 12rem;
+}
+
+.dtree-node-leaf {
+  width: 10.5rem;
+}
+
+.dtree-node-links {
+  gap: 0.5rem;
+}
+
+.dtree-link {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dtree-link:hover {
+  text-decoration: underline;
 }
 </style>
 
@@ -715,7 +742,7 @@ If your instinct is to roll your eyes at yet another AI layer bolted onto your t
 
 - **Verify against the official documentation:** [electronjs.org/docs](https://electronjs.org/docs) for Electron and [v2.tauri.app](https://v2.tauri.app) for Tauri. Make the assistant cite the version it's targeting.
 - **Let it write boilerplate, not understanding:** If you can't explain what a piece of suggested code does, don't keep it.
-- **Never accept security changes without understanding them:** however convenient they make the example.
+- **Never accept security changes without understanding them:** However convenient a change makes the example, understand it first.
 
 **The honest takeaway:** These tools are a real productivity gain when they speed you through things you already understand, and a liability when they let you skip understanding them. Learn the web stack and the shell's security model properly first - then let the tools handle the repetitive parts.
 
