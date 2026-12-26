@@ -28,7 +28,7 @@ If you've read the [Desktop App Developer post](https://dynamicbytes.blog/how-to
 
 First, a note on the title. The term "Linux developer" can mean many different jobs: Kernel work, systems administration, embedded software, cloud infrastructure. This post is about none of those. It's about the **desktop layer** - the apps people click on, the extensions that change how their desktop behaves, the widgets on their panels, the icon packs and themes that make it look the way they like, and everything that sits between the user and the operating system. All of it counts, and all of it is open to you.
 
-**Another note:** This post is about native Linux development. If what you actually had in mind is one codebase that runs on Windows, macOS, and Linux using web technologies like Electron or Tauri, that's cross-platform desktop development, and it gets its own dedicated [post](https://dynamicbytes.blog/coming-soon/) on this blog.
+**Another note:** This post is about native Linux development. If what you actually had in mind is one codebase that runs on Windows, macOS, and Linux using web technologies like Electron or Tauri, that's cross-platform desktop development, and it gets its own dedicated [post](https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/) on this blog.
 
 **One more thing:** Unlike the Windows and macOS posts, you need Linux itself before you can build for it. If you haven't got a machine running it yet, there's a tip for that below, and the [Windows to Linux guide](https://dynamicbytes.blog/how-to-switch-os-from-windows-to-linux-in-2026/) covers the full setup.
 
@@ -162,10 +162,10 @@ The tree below is the short version of everything above, shaped as a few questio
               <span class="dtree-node dtree-node-plain">An app: does it need to run on Windows or macOS too?</span>
               <ul>
                 <li>
-                  <a href="/coming-soon/" class="dtree-node dtree-node-leaf">
+                  <a href="https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/" class="dtree-node dtree-node-leaf">
                     Yes
                     <span class="dtree-sub">Cross-Platform Desktop</span>
-                    <span class="dtree-badge">Coming Soon</span>
+                    <span class="dtree-badge-live">Read Now</span>
                   </a>
                 </li>
                 <li>
@@ -1273,6 +1273,6 @@ Unlike cybersecurity, where certifications like Security+ or OSCP carry real wei
 
 **You've got the full picture:** What Linux desktop development actually involves, everything you can build beyond apps, the honest GTK and Qt breakdown, how to choose between Python, JavaScript, C++ and Rust, what Wayland changes, your first screen and your first extension, how to ship through Flatpak and the other routes, salaries and demand, and a complete roadmap from the command line through shipping your first project.
 
-If cross-platform desktop development - Electron, Tauri - is calling instead, or you want to see how the other desktop platforms compare, the [Desktop App Developer post](https://dynamicbytes.blog/how-to-become-a-desktop-app-developer-2026/) is the hub, the [Windows post](https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/) and [macOS post](https://dynamicbytes.blog/how-to-become-a-macos-developer-2026/) are live, and the [Cross-Platform Desktop post](https://dynamicbytes.blog/coming-soon/) is on the way. And if you haven't got a machine running Linux yet, the [Windows to Linux guide](https://dynamicbytes.blog/how-to-switch-os-from-windows-to-linux-in-2026/) and the [Bash scripting post](https://dynamicbytes.blog/bash-scripting-for-beginners-in-2026-automate-your-linux-workflow/) are the best places to start.
+If cross-platform desktop development - Electron, Tauri - is calling instead, or you want to see how the other desktop platforms compare, the [Desktop App Developer post](https://dynamicbytes.blog/how-to-become-a-desktop-app-developer-2026/) is the hub, the [Windows post](https://dynamicbytes.blog/how-to-become-a-windows-developer-2026/), [macOS post](https://dynamicbytes.blog/how-to-become-a-macos-developer-2026/) and [Cross-Platform Desktop post](https://dynamicbytes.blog/how-to-become-a-cross-platform-desktop-developer-2027/) are all live. And if you haven't got a machine running Linux yet, the [Windows to Linux guide](https://dynamicbytes.blog/how-to-switch-os-from-windows-to-linux-in-2026/) and the [Bash scripting post](https://dynamicbytes.blog/bash-scripting-for-beginners-in-2026-automate-your-linux-workflow/) are the best places to start.
 
 *For questions, portfolio feedback, or to argue about GTK vs Qt - the community links are in the footer.*
